@@ -1,4 +1,4 @@
-# Nik_Shows
+# nik-shows-graduation-project
 
 > Учебный проект на Go с API для контента и рекомендаций.
 
